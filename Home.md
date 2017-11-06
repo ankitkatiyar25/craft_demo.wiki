@@ -1,7 +1,7 @@
 Welcome to the craft_demo wiki!
 
 ## Basic URL Construction
-> GET  http://localhost:4080/twitter_api/
+> GET  http://localhost:8080/twitter_api/
 
 ###Authorization
 > ldap
@@ -12,20 +12,20 @@ Welcome to the craft_demo wiki!
 ## App Details
 | Detail | Value | Description |
 |---|---|---|
-| App Class| AppResource | Class having all app resources |
+| App Class| AppResource | Class having all the app end points |
 | Service Class | Twitter | Singleton Class having the store and all required services |
-| LDAP Auth Config Class | WebSecurityConfig | Class to handle all the auth config |
-| Auth Filter | springSecurityFilterChain | Filter to auth all requests |
-| Bootstrap App Class | UserResource | Class to bootstrap the database |
+| LDAP Auth Config Class | WebSecurityConfig | Class to handle all the auth configs |
+| Auth Filter | springSecurityFilterChain | Filter to auth all the requests |
+| Bootstrap App Class | UserResource | Class to bootstrap in-memory db |
 
 ## API Endpoints
 
 | Endpoint | Description |
 |---|---|
-| / | login and return the top paginated feeds |
-| /tweet | Post a tweet for login user |
-| /follow/{followee} | Add a followee to login user |
-| /unfollow/{followee} | Remove a followee for login user |
+| / | login and return the ordered paginated feeds |
+| /tweet | Post a tweet for the logged-in user |
+| /follow/{followee} | Add a followee to logged-in user |
+| /unfollow/{followee} | Remove a followee for logged-in user |
 
 ##Demo
 
@@ -41,10 +41,10 @@ Bootstrap the in-memory db
 5. curl -X POST "http://localhost:8080/twitter_api/user/ankit/tweet" -d "bye"
 6. curl -X POST "http://localhost:8080/twitter_api/user/ben/follow/ankit"
 
-> Above calls is to add the users ankit and ben. Ankit posted some tweets. Ben to follow ankit.
+> Above calls is to add the users ankit and ben. Ankit posted some tweets. Ben started following ankit.
 
 ### Step 3 
-Open any page in browser. It will redirect to login page. login with user Ben. user:ben and password:benspassword
+Open app in any browser. It will redirect to the login page. login with user Ben. username:ben and password:benspassword
 
 > localhost:8080/twitter_api/
 
@@ -73,7 +73,7 @@ After login response:
 		}
 
 ### Step 5 
-Pagination 
+Paginated Response:
 
 >http://localhost:8080/twitter_api/?start=1&count=1
 
