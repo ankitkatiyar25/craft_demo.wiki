@@ -34,12 +34,12 @@ Start the server.
 
 ### Step 2 
 Bootstrap the in-memory db
-curl -X POST "http://localhost:8080/twitter_api/user/ben/username/Ben"
-curl -X POST "http://localhost:8080/twitter_api/user/ankit/username/Ankit"
-curl -X POST "http://localhost:8080/twitter_api/user/ankit/tweet" -d "Hiii"
-curl -X POST "http://localhost:8080/twitter_api/user/ankit/tweet" -d "Hiii Again"
-curl -X POST "http://localhost:8080/twitter_api/user/ankit/tweet" -d "bye"
-curl -X POST "http://localhost:8080/twitter_api/user/ben/follow/ankit"
+>curl -X POST "http://localhost:8080/twitter_api/user/ben/username/Ben"
+>curl -X POST "http://localhost:8080/twitter_api/user/ankit/username/Ankit"
+>curl -X POST "http://localhost:8080/twitter_api/user/ankit/tweet" -d "Hiii"
+>curl -X POST "http://localhost:8080/twitter_api/user/ankit/tweet" -d "Hiii Again"
+>curl -X POST "http://localhost:8080/twitter_api/user/ankit/tweet" -d "bye"
+>curl -X POST "http://localhost:8080/twitter_api/user/ben/follow/ankit"
 
 > Above calls is to add the users ankit and ben. Ankit posted some tweet. Ben to follow ankit.
 
