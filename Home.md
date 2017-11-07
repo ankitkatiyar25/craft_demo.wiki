@@ -3,7 +3,7 @@ Welcome to the craft_demo wiki!
 ## Basic URL Construction
 > GET  http://localhost:8080/twitter_api/
 
-###Authorization
+###Authentication
 > ldap
 
 ###Returns
